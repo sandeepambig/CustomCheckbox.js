@@ -1,0 +1,25 @@
+*{
+    box-sizing: border-box;
+}
+.checkbox{
+    width: 36px;
+    height: 36px;
+    accent-color: #5128c6;
+    border-radius: 8px;
+    display: none;
+}
+.checkbox-container label{
+    border: 1px solid #c2c2c2;
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.checkbox-container label :hover {
+border-color: #5128c6;
+}
+.checkbox:checked + label{
+    color: green;
+}
